@@ -56,7 +56,58 @@
 ### Step 11:
   Stop
 # Program:
+#include <stdio.h>
+
+#include <math.h>
+
+int main() { float m1, m2, m3, avg;
+
+float eps = 0.0001;
+
+printf("Enter marks for three subjects: ");
+
+scanf("%f %f %f", &m1, &m2, &m3);
+
+avg = (m1 + m2 + m3) / 3.0;
+
+printf("\nAverage: %.2f\n", avg);
+
+printf("Grade: ");
+
+if (avg > 90.0 - eps) {
+
+printf("A\n");
+} else {
+
+if (avg > 80.0 - eps) {
+
+    printf("B\n");
+    
+} else {
+
+    if (avg > 70.0 - eps) {
+    
+        printf("C\n");
+        
+    } else {
+    
+        if (avg > 60.0 - eps) {
+        
+            printf("D\n");
+            
+        } else {
+        
+            printf("F\n");
+            
+        }
+        
+    }
+    
+}
+}
 # Output:
+<img width="995" height="404" alt="image" src="https://github.com/user-attachments/assets/35c94abc-b282-4e64-b745-cffb7c098124" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -88,7 +139,19 @@ Thus, the program was implemented and executed successfully, and the required ou
   Stop
 
 # Program:
+#include <stdio.h>
+
+int main() { int i;
+
+printf("Multiplication Table of 15:\n");
+
+for(i = 1; i <= 10; i++) {
+
+printf("15 x %d = %d\n", i, 15 * i);
+}
 # Output:
+<img width="992" height="582" alt="740422967-1e1aefa4-9e73-40a1-8bae-fe1daa217667" src="https://github.com/user-attachments/assets/cb6ec7c6-ed0c-4f0a-a48b-96ca3c6f1fb6" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -131,7 +194,42 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 7:   
   Stop
 # Program:
+#include <stdio.h>
+
+int main() { int num, i, isPrime = 1;
+
+printf("Enter a number: ");
+
+scanf("%d", &num);
+
+if (num <= 1) {
+
+isPrime = 0;
+} else {
+
+for (i = 2; i * i <= num; i++) {
+
+    if (num % i == 0) {
+    
+        isPrime = 0;
+        
+        break;
+        
+    }
+    
+}
+}
+
+if (isPrime)
+
+printf("%d is a Prime Number.\n", num);
+else
+
+printf("%d is NOT a Prime Number.\n", num);
+return 0;<
+
 # Output:
+<img width="986" height="247" alt="740423154-41d50eea-cc8a-48e8-b6ab-af62fb03cb01" src="https://github.com/user-attachments/assets/ca3366de-cdae-4ccd-ad18-e06c5d2037e8" />
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -179,7 +277,26 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:   
   Stop
 # Program:
+for (j = i; j <= n; j++) {
+    if (i == 1 || j == i)
+        printf("%d", j);
+    else
+        printf(" ");
+}
+
+k = j - 2;
+for (j = 1; j < i; j++) {
+    if (i == n || j == i - 1)
+        printf("%d", k);
+    else
+        printf(" ");
+    k--;
+}
+
+printf("\n");
 # Output:
+<img width="994" height="369" alt="image" src="https://github.com/user-attachments/assets/231411c0-f5a2-4f9b-8f5f-f2882e2d2c0c" />
+
 # Result: 
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -232,6 +349,25 @@ Thus, the program was implemented and executed successfully, and the required ou
   Decrease i by 1 and go back to Step 6.
 ### Step 8:
   Stop
+program:
+for (j = i; j <=7; j++) {
+
+    printf("%d ", j);
+    
+}
+
+printf("0 ");
+
+for (j = 7; j >=i  ; j--) {
+
+    printf("%d ", j);
+    
+}
+
+printf("\n");
+output:
+<img width="987" height="448" alt="740423962-867d2001-0ad4-4163-ae61-b7050308ace8" src="https://github.com/user-attachments/assets/53a43dc9-1fa0-4255-9073-7250c527187d" />
+
 # Result:
   Thus, the program was implemented and executed successfully, and the required output was obtained.
 
